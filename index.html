@@ -111,7 +111,11 @@ footer a{color:var(--gold2);font-weight:700}
 
 .office-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .office-grid figure,.gallery figure{margin:0;min-width:0}
-.office-grid img,.gallery img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;border:6px solid #fff;box-shadow:0 18px 40px rgba(20,33,61,.14)}
+.office-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(20,33,61,.10)}
+.gallery img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;border:6px solid #fff;box-shadow:0 18px 40px rgba(20,33,61,.14)}
+.office-text{max-width:820px;margin:0 auto 34px}
+.office-text p{color:var(--muted);text-align:justify;margin-bottom:16px}
+@media(max-width:820px){.office-text p{text-align:justify;text-align-last:center}}
 .office-grid figcaption,.gallery figcaption{text-align:center;margin-top:12px;font-size:14px;color:var(--muted)}
 .office-grid figcaption b,.gallery figcaption b{display:block;color:var(--navy);font-family:'Fraunces',serif;font-size:17px}
 .office-info{margin-top:26px;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:26px;text-align:center}
@@ -198,13 +202,16 @@ footer a{color:var(--gold2);font-weight:700}
 <section id="escritorio">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">O escritório</div>
-      <h2>Um espaço pensado para acolher você</h2>
-      <p>Atendimento presencial em Gramado e Canela, na Serra Gaúcha, e também em Barra do Quaraí, Uruguaiana, Porto Alegre e Florianópolis. A primeira conversa pode começar pelo WhatsApp, sem compromisso.</p>
+      <div class="kicker">Escritório</div>
+      <h2>Sobre o escritório</h2>
+    </div>
+    <div class="office-text reveal">
+      <p>Com atendimento em Gramado e Canela, na Serra Gaúcha, o escritório do doutor Luiz Cristiano Souza nasceu da união entre a advocacia e a educação. Formado em Direito pela Universidade de Caxias do Sul, no Campus Universitário da Região das Hortênsias, e professor, ele construiu uma atuação voltada ao Direito de Família e Sucessões, com atenção especial aos direitos das crianças e dos adolescentes.</p>
+      <p>Além de Gramado e Canela, o atendimento alcança Barra do Quaraí, Uruguaiana, Porto Alegre e Florianópolis, de forma presencial ou on-line. Em cada conversa, o compromisso é o mesmo: escutar com calma, explicar os caminhos possíveis em linguagem clara e conduzir o caso com responsabilidade, acolhimento e estratégia.</p>
     </div>
     <div class="office-grid">
-      <figure class="reveal"><img src="escritorio-sala.jpg" alt="Sala de atendimento do escritório do Dr. Luiz Cristiano Souza"><figcaption><b>Sala de atendimento</b>Escuta com calma e sigilo</figcaption></figure>
-      <figure class="reveal"><img src="escritorio-logo.jpg" alt="Logo dourada do escritório na parede azul-marinho"><figcaption><b>Identidade do escritório</b>Azul-marinho e dourado</figcaption></figure>
+      <figure class="reveal"><img src="escritorio-sala.jpg" alt="Escritório do Dr. Luiz Cristiano Souza"><figcaption>O escritório</figcaption></figure>
+      <figure class="reveal"><img src="escritorio-logo.jpg" alt="Logo dourada do escritório na parede azul-marinho"><figcaption>Identidade do escritório</figcaption></figure>
     </div>
     <div class="office-info reveal">
       <p>Para agendar uma conversa presencial ou on-line, chame no WhatsApp e conte, com suas palavras, o que está acontecendo.</p>
